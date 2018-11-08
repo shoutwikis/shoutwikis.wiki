@@ -1,13 +1,14 @@
 ==选项一==
 #下载浏览器 (选'亚洲版')
-#*https://getcocoon.com/support/download
+#*[https://getcocoon.com/support/download 下载链接]
 #按视频说明设置浏览器：
 #*[暂空]
 
 ==选项二==
 #下载工具
-#*[暂空]
-
+#*[https://github.com/shadowsocksrr/shadowsocksr-csharp/releases 下载链接]
+#**只需要下载结尾是win-4.9.0.zip的文件。下载后解压。
+#**解压后，打开相关文件夹，运行以 dotnet4.0.exe 或 dotnet2.0.exe 为结尾的工具。(具体取决于你的视窗系统是否曾安装过.Net4.0)
 ==选项三==
 #SSH 办法
 #*[暂空]
